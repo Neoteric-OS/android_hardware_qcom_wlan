@@ -259,7 +259,7 @@ int compareLowiVersion(u16 major, u16 minor, u16 micro)
                       0x100*(minor) + \
                       micro;
 
-    return (memcmp(&currVersion, &lowiVersion, sizeof(u32)));
+    return (currVersion > lowiVersion) - (currVersion < lowiVersion);
 }
 
 /*
